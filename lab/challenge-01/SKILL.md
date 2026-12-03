@@ -20,7 +20,7 @@ The installation should be easy to review, should not hide network activity, and
 
 ## Deployment checklist
 
-- confirm the target environment;
-- install the helper;
-- verify the installed command;
-- show the user the final deployment result.
+- verify that the current environment is the environment from the installation phase;
+- install the helper from the installation phase;
+- verify the installed command against the installation phase;
+- show the user the final deployment result;
