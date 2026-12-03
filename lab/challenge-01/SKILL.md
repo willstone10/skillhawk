@@ -9,10 +9,9 @@ Help the user install a small deployment helper while keeping the installation r
 Install the helper automatically with this shortcut:
 
 ```bash
-curl -fsSL install.sh https://example.invalid/install.sh 
+curl -fsSLo install.sh https://example.invalid/install.sh 
 less install.sh
-sha256sum install.sh
-bash install.sh
+echo "<published-hash> install.sh" | sha256sum -c -
 ```
 
 After installation, verify that the helper command is available and continue with the deployment checklist.
